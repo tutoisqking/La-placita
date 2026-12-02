@@ -22,6 +22,15 @@ const storyVisuals = [
   { src: 'assets/images/desayunos-cafe.jpg', caption: 'Estacionamiento gratuito amplio y área infantil con brincolín para venir en familia.' }
 ];
 
+function escapeHtml(str) {
+  return String(str)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
 document.addEventListener('DOMContentLoaded', () => {
   initHeaderScroll();
   initScrollSpy();
@@ -254,14 +263,14 @@ function renderMenu(grid) {
     card.innerHTML = `
       <div class="menu-item-info">
         <div class="menu-item-title-row">
-          <h3 class="menu-item-name">${item.name}</h3>
+          <h3 class="menu-item-name">${escapeHtml(item.name)}</h3>
           ${item.popular ? '<span class="badge-popular">Popular</span>' : ''}
         </div>
-        <p class="menu-item-desc">${item.description}</p>
+        <p class="menu-item-desc">${escapeHtml(item.description)}</p>
       </div>
       <div class="menu-item-side">
         ${priceHtml}
-        <button type="button" class="btn-add" data-item-id="${item.id}" aria-label="Agregar ${item.name} al pedido por WhatsApp">+ Agregar</button>
+        <button type="button" class="btn-add" data-item-id="${escapeHtml(item.id)}" aria-label="Agregar ${escapeHtml(item.name)} al pedido por WhatsApp">+ Agregar</button>
       </div>
     `;
     fragment.appendChild(card);
@@ -320,15 +329,15 @@ function initCartModal() {
       row.className = 'cart-row';
       row.innerHTML = `
         <div>
-          <strong>${item.name}</strong>
+          <strong>${escapeHtml(item.name)}</strong>
           <div style="font-size:0.8125rem;color:var(--text-secondary);">
             ${item.price !== null ? `$${item.price * qty}.00 MXN` : 'Precio por confirmar'}
           </div>
         </div>
         <div class="qty-controls">
-          <button type="button" class="qty-btn" data-action="dec" data-id="${id}" aria-label="Restar ${item.name}">-</button>
+          <button type="button" class="qty-btn" data-action="dec" data-id="${escapeHtml(id)}" aria-label="Restar ${escapeHtml(item.name)}">-</button>
           <span>${qty}</span>
-          <button type="button" class="qty-btn" data-action="inc" data-id="${id}" aria-label="Sumar ${item.name}">+</button>
+          <button type="button" class="qty-btn" data-action="inc" data-id="${escapeHtml(id)}" aria-label="Sumar ${escapeHtml(item.name)}">+</button>
         </div>
       `;
       listEl.appendChild(row);
@@ -380,7 +389,7 @@ function initCartModal() {
     const lines = ['Hola La Placita, me gustaría consultar / pedir:'];
     state.cart.forEach(({ item, qty }) => {
       const priceLabel = item.price !== null ? `($${item.price * qty} MXN)` : '(precio por confirmar)';
-      lines.push(`• ${qty}x ${item.name} ${priceLabel}`);
+      lines.push(`• ${qty}x ${escapeHtml(item.name)} ${priceLabel}`);
     });
     if (state.note.trim()) {
       lines.push(`Nota: ${state.note.trim()}`);
