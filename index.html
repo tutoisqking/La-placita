@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Placita · Plaza Gastronómica en Chihuahua | Desayunos, Antojitos y Parrilla</title>
+  <meta name="description" content="La Placita en Chihuahua: desayunos desde las 7:00 a.m., birria, antojitos, tacos, hamburguesas, alitas y café al aire libre en Av. de las Industrias 16903.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#18181B">
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="restaurant.restaurant">
+  <meta property="og:title" content="La Placita · Plaza Gastronómica en Chihuahua">
+  <meta property="og:description" content="Plaza gastronómica al aire libre con mesas picnic, estacionamiento gratuito y área infantil. Desayunos, antojitos, tacos, hamburguesas y café.">
+  <meta property="og:image" content="assets/images/hero-plaza.jpg">
+  <meta property="og:locale" content="es_MX">
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- Schema.org Local SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "La Placita - Plaza Gastronómica",
+    "telephone": "+52 614 486 4635",
+    "priceRange": "$100 - $200 MXN",
+    "servesCuisine": ["Mexicana", "Desayunos", "Antojitos", "Hamburguesas", "Alitas", "Café"],
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Av. de las Industrias 16903, Col. Dumas",
+      "addressLocality": "Chihuahua",
+      "addressRegion": "Chih.",
+      "postalCode": "31137",
+      "addressCountry": "MX"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        "opens": "07:00",
+        "closes": "22:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Sunday",
+        "opens": "07:00",
+        "closes": "16:30"
+      }
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "reviewCount": "16"
+    },
+    "sameAs": [
+      "https://www.facebook.com/share/19nPohDxVf/?mibextid=wwXIfr",
+      "https://www.ubereats.com/mx/store/la-placita-chihuahua/zhk7AQAhVwud9iyxud9ScA"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
+
+  <!-- Header -->
+  <header id="site-header" class="site-header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" aria-label="Inicio de La Placita Plaza Gastronómica">
+        <svg class="brand-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect width="64" height="64" rx="16" fill="#18181B"/>
+          <path d="M16 48V28C16 19.163 23.163 12 32 12C40.837 12 48 19.163 48 28V48" stroke="#F7F5F0" stroke-width="3.5" stroke-linecap="round"/>
+          <circle cx="32" cy="27" r="7" fill="#C85A32"/>
+          <path d="M12 48H52" stroke="#3F5E4D" stroke-width="3.5" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">La Placita</span>
+          <span class="brand-sub">Plaza Gastronómica</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navegación principal">
+        <a href="#momentos" class="nav-link">Cocina</a>
+        <a href="#menu" class="nav-link">Menú</a>
+        <a href="#experiencia" class="nav-link">La Plaza</a>
+        <a href="#galeria" class="nav-link">Galería</a>
+        <a href="#ubicacion" class="nav-link">Ubicación</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="https://wa.me/526144864635?text=Hola%20La%20Placita%2C%20quiero%20hacer%20un%20pedido%20o%20consultar%20disponibilidad." target="_blank" rel="noopener noreferrer" class="btn btn-primary header-cta">
+          Pedir por WhatsApp
+        </a>
+        <button id="menu-toggle" type="button" class="menu-toggle" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="mobile-nav">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="mobile-nav" class="mobile-nav" aria-hidden="true" role="dialog" aria-label="Menú móvil">
+    <div class="mobile-nav-header">
+      <span class="brand-name" style="font-size:1.2rem;">La Placita · Chihuahua</span>
+      <button id="mobile-nav-close" type="button" class="mobile-nav-close" aria-label="Cerrar menú">✕</button>
+    </div>
+    <nav class="mobile-nav-links" aria-label="Navegación móvil">
+      <a href="#momentos" class="mobile-nav-link">Cocina del día</a>
+      <a href="#menu" class="mobile-nav-link">Menú completo</a>
+      <a href="#experiencia" class="mobile-nav-link">La Plaza</a>
+      <a href="#galeria" class="mobile-nav-link">Galería</a>
+      <a href="#ubicacion" class="mobile-nav-link">Ubicación y Horarios</a>
+    </nav>
+    <div>
+      <a href="https://wa.me/526144864635?text=Hola%20La%20Placita%2C%20me%20gustar%C3%ADa%20hacer%20un%20pedido." target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width:100%;">
+        Escribir por WhatsApp (+52 614 486 4635)
+      </a>
+    </div>
+  </div>
+
+  <main id="contenido-principal">
+    <!-- 1. Hero -->
+    <section id="inicio" class="hero">
+      <div class="hero-media">
+        <img id="hero-bg-img" src="assets/images/hero-plaza.jpg" alt="Mesa al aire libre en La Placita con tacos, salsas frescas y café" fetchpriority="high">
+      </div>
+      <div class="hero-overlay"></div>
+      <div class="container hero-shell">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span id="live-status-dot" class="status-dot" aria-hidden="true"></span>
+            <span id="live-status-text">Martes a Sábado 7:00 a.m. – 10:00 p.m.</span>
+          </div>
+          <h1>Desayunos, antojitos y parrilla <span class="serif-italic">al aire libre</span> en Chihuahua.</h1>
+          <p class="hero-lead">
+            Plaza gastronómica en la zona norte con mesas tipo picnic, estacionamiento gratuito y sabores para cada hora del día: de chilaquiles y café de mañana a tacos, hamburguesas y alitas por la tarde.
+          </p>
+          <div class="hero-actions">
+            <a href="#menu" class="btn btn-primary">Explorar el menú</a>
+            <a href="https://maps.google.com/maps?cid=17797614727134338121" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light">
+              Cómo llegar
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-meta-grid" aria-label="Datos rápidos del restaurante">
+          <div class="hero-meta-item">
+            <span class="hero-meta-label">Calificación</span>
+            <strong class="hero-meta-value">★ 4.9 en Google Maps y Uber Eats</strong>
+          </div>
+          <div class="hero-meta-item">
+            <span class="hero-meta-label">Ubicación</span>
+            <strong class="hero-meta-value">Av. de las Industrias 16903, Col. Dumas</strong>
+          </div>
+          <div class="hero-meta-item">
+            <span class="hero-meta-label">Comodidades</span>
+            <strong class="hero-meta-value">Estacionamiento gratis y área infantil</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Momentos del Día (Layout asimétrico editorial) -->
+    <section id="momentos" class="section">
+      <div class="container">
+        <header class="section-header-split reveal">
+          <div>
+            <span class="eyebrow">Cocina todo el día</span>
+            <h2 class="section-title">Un mismo lugar, tres momentos <span class="serif-italic">para disfrutar.</span></h2>
+          </div>
+          <p class="section-desc">Desde las 7:00 a.m. hasta la noche, cada puesto de la plaza prepara opciones pensadas para venir en familia, con amigos o pasar por tu pedido.</p>
+        </header>
+
+        <div class="moments-grid">
+          <article class="moment-card is-featured reveal">
+            <div class="moment-img-wrap">
+              <img src="assets/images/desayunos-cafe.jpg" alt="Chilaquiles verdes, huevos rancheros y latte de barra de café" loading="lazy">
+            </div>
+            <div class="moment-body">
+              <div class="moment-top">
+                <span class="moment-num">01</span>
+                <span class="moment-tag">Desde las 7:00 a.m.</span>
+              </div>
+              <h3>Desayunos y Barra de Café</h3>
+              <p>Chilaquiles, huevos rancheros, machaca, omelettes, molletes, pan francés y barra de café frío o caliente.</p>
+              <a href="#menu" class="moment-link" data-jump-category="desayunos">Ver desayunos →</a>
+            </div>
+          </article>
+
+          <article class="moment-card reveal">
+            <div class="moment-img-wrap">
+              <img src="assets/images/tacos-cortes.jpg" alt="Tacos de arrachera y bistec en tortilla de maíz con salsa" loading="lazy">
+            </div>
+            <div class="moment-body">
+              <div class="moment-top">
+                <span class="moment-num">02</span>
+                <span class="moment-tag">Tradición de plaza</span>
+              </div>
+              <h3>Antojitos, Birria y Tacos</h3>
+              <p>Menudo, birria, barbacoa, sopes, huaraches de maíz azul, flautas, montados gigantes y tacos de arrachera o ribeye.</p>
+              <a href="#menu" class="moment-link" data-jump-category="antojitos">Ver antojitos y tacos →</a>
+            </div>
+          </article>
+
+          <article class="moment-card reveal">
+            <div class="moment-img-wrap">
+              <img src="assets/images/hamburguesas-alitas.jpg" alt="Hamburguesa con aguacate y tocino, papas y alitas glaseadas" loading="lazy">
+            </div>
+            <div class="moment-body">
+              <div class="moment-top">
+                <span class="moment-num">03</span>
+                <span class="moment-tag">Tarde y noche</span>
+              </div>
+              <h3>Hamburguesas, Alitas y Snacks</h3>
+              <p>Hamburguesas, paninis, alitas, boneless, pizzas personales, elotes chorreados, menú infantil y postres caseros.</p>
+              <a href="#menu" class="moment-link" data-jump-category="hamburguesas-tortas">Ver hamburguesas y alitas →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Menú Interactivo -->
+    <section id="menu" class="section menu-section">
+      <div class="container">
+        <header class="section-header-split reveal">
+          <div>
+            <span class="eyebrow">Menú de La Placita</span>
+            <h2 class="section-title">Elige tus platillos y arma tu pedido <span class="serif-italic">por WhatsApp.</span></h2>
+          </div>
+          <p class="section-desc">Filtra por categoría o busca un platillo. Los precios mostrados corresponden a nuestra carta publicada; los artículos marcados como "Por confirmar" se cotizan directo por WhatsApp.</p>
+        </header>
+
+        <div class="menu-controls">
+          <div class="menu-controls-top">
+            <div class="menu-search-wrap">
+              <svg class="menu-search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <input id="menu-search" type="search" class="menu-search" placeholder="Buscar tacos, chilaquiles, alitas, café..." aria-label="Buscar platillo en el menú">
+            </div>
+            <span id="menu-count" class="menu-count" aria-live="polite"></span>
+          </div>
+          <div id="category-tabs" class="category-tabs" role="group" aria-label="Categorías del menú"></div>
+        </div>
+
+        <div id="menu-grid" class="menu-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- 4. Experiencia La Placita (Scrollytelling Oscuro - Intel Inspired) -->
+    <section id="experiencia" class="section experience-section">
+      <div class="container">
+        <header class="section-header-split reveal">
+          <div>
+            <span class="eyebrow">El espacio</span>
+            <h2 class="section-title">Comida variada al aire libre, <span class="serif-italic">sin prisas</span> ni complicaciones.</h2>
+          </div>
+          <p class="section-desc">Pensada como punto de encuentro en el norte de Chihuahua, donde cada integrante de la familia encuentra lo que se le antoja.</p>
+        </header>
+
+        <div class="scrolly-layout">
+          <div class="scrolly-visual">
+            <img id="scrolly-img" src="assets/images/experiencia-plaza.jpg" alt="Plaza gastronómica al aire libre con puestos en L y mesas picnic" loading="lazy">
+            <div id="scrolly-caption" class="scrolly-caption">
+              Puestos fijos dispuestos en L alrededor de mesas tipo picnic al aire libre.
+            </div>
+          </div>
+
+          <div class="scrolly-steps-wrap">
+            <div class="scrolly-progress-track" aria-hidden="true">
+              <div id="scrolly-progress-fill" class="scrolly-progress-fill"></div>
+            </div>
+            <div class="scrolly-steps">
+              <article class="story-step is-active" data-step="0">
+                <div class="story-num">01 / DISEÑO EN PLAZA ABIERTA</div>
+                <h3>Mesas tipo picnic al centro</h3>
+                <p>Puestos fijos organizados en forma de "L" alrededor de un patio central al aire libre para compartir en grupo aunque cada quien pida un platillo distinto.</p>
+              </article>
+
+              <article class="story-step" data-step="1">
+                <div class="story-num">02 / PARA TODOS LOS GUSTOS</div>
+                <h3>De desayuno temprano a cena ligera</h3>
+                <p>Desde café y huevos rancheros por la mañana hasta birria, paninis, ensaladas, alitas y postres por la tarde.</p>
+              </article>
+
+              <article class="story-step" data-step="2">
+                <div class="story-num">03 / COMODIDAD FAMILIAR</div>
+                <h3>Estacionamiento gratuito y área infantil</h3>
+                <p>Llega cómodo con estacionamiento propio sin costo y un área infantil con brincolín para que las familias disfruten con tranquilidad.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Galería Visual -->
+    <section id="galeria" class="section">
+      <div class="container">
+        <header class="section-header-split reveal">
+          <div>
+            <span class="eyebrow">Galería</span>
+            <h2 class="section-title">Un vistazo a nuestra mesa y a <span class="serif-italic">la plaza.</span></h2>
+          </div>
+          <p class="section-desc">Toca cualquier fotografía para verla en grande. Espacio preparado para seguir sumando fotografías reales de temporada.</p>
+        </header>
+
+        <div class="gallery-grid">
+          <button type="button" class="gallery-item is-wide" aria-label="Ampliar foto: Mesa compartida en la plaza">
+            <img src="assets/images/hero-plaza.jpg" alt="Mesa compartida en la plaza con tacos y bebidas" loading="lazy">
+            <span class="gallery-label">Mesa en la plaza</span>
+            <span class="gallery-zoom" aria-hidden="true">⤢</span>
+          </button>
+          <button type="button" class="gallery-item" aria-label="Ampliar foto: Desayunos y barra de café">
+            <img src="assets/images/desayunos-cafe.jpg" alt="Chilaquiles y huevos rancheros con café" loading="lazy">
+            <span class="gallery-label">Desayunos y café</span>
+            <span class="gallery-zoom" aria-hidden="true">⤢</span>
+          </button>
+          <button type="button" class="gallery-item" aria-label="Ampliar foto: Tacos y cortes">
+            <img src="assets/images/tacos-cortes.jpg" alt="Tacos de arrachera con salsa" loading="lazy">
+            <span class="gallery-label">Tacos y cortes</span>
+            <span class="gallery-zoom" aria-hidden="true">⤢</span>
+          </button>
+          <button type="button" class="gallery-item" aria-label="Ampliar foto: Hamburguesas y alitas">
+            <img src="assets/images/hamburguesas-alitas.jpg" alt="Hamburguesa artesanal con papas y alitas" loading="lazy">
+            <span class="gallery-label">Hamburguesas y alitas</span>
+            <span class="gallery-zoom" aria-hidden="true">⤢</span>
+          </button>
+          <button type="button" class="gallery-item" aria-label="Ampliar foto: Espacio al aire libre">
+            <img src="assets/images/experiencia-plaza.jpg" alt="Plaza gastronómica al aire libre" loading="lazy">
+            <span class="gallery-label">Plaza al aire libre</span>
+            <span class="gallery-zoom" aria-hidden="true">⤢</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Prueba Social -->
+    <section class="section" style="padding-top:0;">
+      <div class="container">
+        <div class="proof-card reveal">
+          <div class="proof-score">
+            <div class="eyebrow">Reputación local</div>
+            <div class="rating-big">4.9</div>
+            <div class="rating-stars" aria-label="Calificación de 4.9 de 5 estrellas">★★★★★</div>
+            <p class="proof-sub">
+              Calificación verificada en Google Maps (16 reseñas) y Uber Eats.
+            </p>
+          </div>
+          <div class="proof-body">
+            <blockquote class="proof-quote">
+              “La Placita tiene un concepto al aire libre muy agradable: puestos fijos en L, mesas tipo picnic al centro y área infantil con brincolín.”
+              <footer>
+                — Reseña en Google Maps · [Espacio para sumar más testimonios reales de clientes]
+              </footer>
+            </blockquote>
+            <div class="proof-links">
+              <a href="https://maps.google.com/maps?cid=17797614727134338121" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                Ver reseñas en Google Maps
+              </a>
+              <a href="https://www.facebook.com/share/19nPohDxVf/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                Visitar Facebook
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Ubicación, Horarios y Canales de Pedido -->
+    <section id="ubicacion" class="section location-section">
+      <div class="container">
+        <header class="section-header-split reveal">
+          <div>
+            <span class="eyebrow">Visítanos o pide hoy</span>
+            <h2 class="section-title">Encuéntranos en el norte <span class="serif-italic">de Chihuahua.</span></h2>
+          </div>
+          <p class="section-desc">Pide directo por WhatsApp para recoger en plaza, encuéntranos en apps de entrega o ven directo a disfrutar las mesas al aire libre.</p>
+        </header>
+
+        <div class="location-grid">
+          <div class="info-panel reveal">
+            <div class="info-block">
+              <h3>Dirección</h3>
+              <p>Av. de las Industrias 16903 (esq. Av. Alejandro Dumas y Calle Mina El Pirin), Col. Dumas, C.P. 31137, Chihuahua, Chih.</p>
+            </div>
+
+            <div class="info-block">
+              <h3>Horario de comedor</h3>
+              <ul class="hours-list">
+                <li><span>Martes a Sábado</span><strong>7:00 a.m. – 10:00 p.m.</strong></li>
+                <li><span>Domingo</span><strong>7:00 a.m. – 4:30 p.m.</strong></li>
+                <li><span>Lunes</span><strong>Cerrado</strong></li>
+              </ul>
+            </div>
+
+            <div class="info-block">
+              <h3>Contacto y pedidos</h3>
+              <div class="channels-row">
+                <a href="https://wa.me/526144864635?text=Hola%20La%20Placita%2C%20quiero%20hacer%20un%20pedido." target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                  WhatsApp +52 614 486 4635
+                </a>
+                <a href="https://www.ubereats.com/mx/store/la-placita-chihuahua/zhk7AQAhVwud9iyxud9ScA" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                  Uber Eats
+                </a>
+                <a href="https://web.didiglobal.com/mx/food/chihuahua-chh/?page=13" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                  DiDi Food
+                </a>
+                <a href="https://www.facebook.com/share/19nPohDxVf/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                  Facebook
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="map-frame-wrap reveal">
+            <iframe
+              title="Mapa de ubicación de La Placita en Chihuahua"
+              src="https://maps.google.com/maps?q=Av.%20de%20las%20Industrias%2016903%2C%20Chihuahua%2C%20Chih.&t=&z=16&ie=UTF8&iwloc=&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <div class="brand" style="color:var(--text-on-dark);margin-bottom:12px;">
+            <svg class="brand-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+              <rect width="64" height="64" rx="16" fill="#232327"/>
+              <path d="M16 48V28C16 19.163 23.163 12 32 12C40.837 12 48 19.163 48 28V48" stroke="#F7F5F0" stroke-width="3.5" stroke-linecap="round"/>
+              <circle cx="32" cy="27" r="7" fill="#C85A32"/>
+              <path d="M12 48H52" stroke="#3F5E4D" stroke-width="3.5" stroke-linecap="round"/>
+            </svg>
+            <span class="brand-text">
+              <span class="brand-name">La Placita</span>
+              <span class="brand-sub">Plaza Gastronómica</span>
+            </span>
+          </div>
+          <p class="footer-desc">
+            Av. de las Industrias 16903, Col. Dumas, C.P. 31137, Chihuahua, Chih. Estacionamiento gratuito y área infantil al aire libre.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Explorar</h3>
+          <ul class="footer-links">
+            <li><a href="#momentos">Cocina del día</a></li>
+            <li><a href="#menu">Menú completo</a></li>
+            <li><a href="#experiencia">La Plaza</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#ubicacion">Ubicación</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Horarios y Canales</h3>
+          <ul class="footer-links">
+            <li>Mar–Sáb: 7:00 a.m. – 10:00 p.m.</li>
+            <li>Domingo: 7:00 a.m. – 4:30 p.m.</li>
+            <li>Lunes: Cerrado</li>
+            <li><a href="https://wa.me/526144864635" target="_blank" rel="noopener noreferrer">WhatsApp: +52 614 486 4635</a></li>
+            <li><a href="https://maps.google.com/maps?cid=17797614727134338121" target="_blank" rel="noopener noreferrer">Abrir en Google Maps</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 La Placita · Plaza Gastronómica, Chihuahua.</span>
+        <span>Rango promedio: $100 – $200 MXN por persona.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Order Bar -->
+  <div id="order-bar" class="order-bar" role="region" aria-label="Resumen de pedido">
+    <span id="order-bar-count" style="font-weight:600;font-size:0.9rem;">0 platillos en tu pedido</span>
+    <button id="open-cart-btn" type="button" class="btn btn-primary" style="padding:8px 16px;min-height:38px;font-size:0.85rem;">
+      Ver y enviar por WhatsApp
+    </button>
+  </div>
+
+  <!-- Cart Modal -->
+  <div id="cart-modal" class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="cart-modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="cart-modal-title" style="font-size:1.35rem;">Tu pedido para WhatsApp</h2>
+        <button id="close-cart-btn" type="button" class="modal-close" aria-label="Cerrar resumen de pedido">✕</button>
+      </div>
+      <div id="cart-list" class="cart-list"></div>
+      <p id="cart-total" style="font-weight:600;margin:0 0 14px;"></p>
+      <label for="cart-note" style="display:block;font-size:0.85rem;font-weight:600;margin-bottom:6px;">Nota adicional (opcional)</label>
+      <textarea id="cart-note" class="cart-note" rows="2" placeholder="Ej. Para recoger a la 1:30 p.m., sin cebolla, salsa aparte..."></textarea>
+      <button id="send-whatsapp-btn" type="button" class="btn btn-primary" style="width:100%;">
+        Enviar pedido por WhatsApp (+52 614 486 4635)
+      </button>
+    </div>
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox-modal" class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Vista ampliada de fotografía">
+    <div class="modal-card lightbox-card">
+      <div class="modal-header" style="margin-bottom:10px;">
+        <span id="lightbox-caption" style="font-weight:600;"></span>
+        <button id="lightbox-close" type="button" class="modal-close" style="background:var(--bg-dark-elevated);color:#FFF;border-color:var(--border-dark);" aria-label="Cerrar imagen">✕</button>
+      </div>
+      <img id="lightbox-img" src="" alt="">
+      <div style="display:flex;justify-content:space-between;margin-top:12px;">
+        <button id="lightbox-prev" type="button" class="btn btn-outline-light" style="padding:8px 16px;min-height:38px;">← Anterior</button>
+        <button id="lightbox-next" type="button" class="btn btn-outline-light" style="padding:8px 16px;min-height:38px;">Siguiente →</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
